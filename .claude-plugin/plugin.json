@@ -1,0 +1,14 @@
+{
+  "name": "ledger-climbing",
+  "version": "1.0.0",
+  "description": "Plan your climbing training with Claude. Requires a LEDGER account: reads your logs, notes and test results, and can create, edit, schedule and delete exercises, sessions, notes and logs.",
+  "author": {
+    "name": "LEDGER Climbing",
+    "email": "support@ledgerclimbing.com",
+    "url": "https://ledgerclimbing.com"
+  },
+  "homepage": "https://ledgerclimbing.com",
+  "privacyPolicyUrl": "https://ledgerclimbing.com/privacy",
+  "license": "Proprietary",
+  "keywords": ["climbing", "bouldering", "training", "hangboard", "training plan"]
+}
